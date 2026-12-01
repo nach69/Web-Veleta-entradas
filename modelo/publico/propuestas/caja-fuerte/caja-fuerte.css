@@ -1,0 +1,47 @@
+/* Propuesta 3 · La caja fuerte: la ruleta avanza con cada segundo; al abrir la venta marca la combinación,
+   gira el volante y se abre la puerta. Dentro, las entradas en fajos. */
+.caja { width: 100%; max-width: 290px; margin-top: 6px; }
+.caja__cuerpo {
+  position: relative; aspect-ratio: 300 / 340; padding: 12px; border-radius: 14px; perspective: 900px;
+  background: linear-gradient(135deg, #3b3b3b, #161616 60%, #0b0b0b); box-shadow: inset 0 0 0 2px #5a5a5a, 0 26px 40px rgba(0,0,0,.7);
+}
+.caja__interior {
+  position: absolute; inset: 12px; border-radius: 8px; padding: 16px 14px; display: flex; flex-direction: column; justify-content: center; gap: 12px;
+  background: radial-gradient(ellipse at 50% 0, #2c2c2c, #0a0a0a 75%); box-shadow: inset 0 0 26px #000;
+}
+.caja__interior .evento__nombre { font-size: calc(1.8rem * var(--estirado)); }
+.caja__interior .evento__fecha { font-size: .72rem; }
+.caja__interior .evento__lugar { font-size: .85rem; margin-top: 2px; }
+.fajos { display: grid; gap: 10px; }
+.fajo {
+  position: relative; display: flex; align-items: center; justify-content: space-between; gap: 8px; padding: 8px 0 8px 12px; color: #111; text-decoration: none;
+  background: linear-gradient(#f0f0f0, #d6d6d6); border-radius: 3px; box-shadow: 0 2px 0 #b3b3b3, 0 4px 0 #8f8f8f, 0 6px 0 #6d6d6d, 0 10px 14px rgba(0,0,0,.6);
+}
+.fajo span { display: flex; flex-direction: column; font-weight: 700; font-size: .9rem; line-height: 1.15; }
+.fajo small { font-weight: 400; font-size: .75rem; }
+.fajo b { align-self: stretch; display: grid; place-items: center; padding: 0 14px; margin-right: 18px; background: #111; color: #f3f3f3; font-weight: 400; font-size: calc(1.35rem * var(--estirado)); }
+[data-estado="abierto"] .fajo { animation: aparecer .5s both; }
+[data-estado="abierto"] .fajo:nth-child(2) { animation-delay: .12s; }
+[data-estado="abierto"] .fajo:nth-child(3) { animation-delay: .24s; }
+@keyframes aparecer { from { opacity: 0; transform: translateY(8px); } }
+
+.caja__puerta { position: absolute; inset: 12px; transform-origin: left center; transform-style: preserve-3d; z-index: 2; }
+.puerta { display: block; width: 100%; height: 100%; backface-visibility: hidden; -webkit-backface-visibility: hidden; }
+.caja__dorso { position: absolute; inset: 0; border-radius: 10px; transform: rotateY(180deg); backface-visibility: hidden; -webkit-backface-visibility: hidden; background: linear-gradient(90deg, #0d0d0d, #2a2a2a); box-shadow: inset 0 0 0 2px #444; }
+.dial, .rueda { transform-box: fill-box; transform-origin: center; }
+.dial { transition: transform .3s cubic-bezier(.3, 1.7, .5, 1); }
+[data-estado="abierto"] .caja__puerta, html:not(.js) .caja__puerta { transform: rotateY(-100deg); }
+html:not(.js) .caja__puerta { display: none; }
+.quieto[data-estado="abierto"] .caja__puerta { transform: none; opacity: 0; pointer-events: none; }
+.caja__pies { display: flex; justify-content: space-between; padding: 0 22px; }
+.caja__pies i { width: 34px; height: 10px; background: #2a2a2a; border-radius: 0 0 6px 6px; }
+
+/* Placa de la cuenta atrás, metal grabado */
+.placa-cuenta { width: 100%; max-width: 290px; text-align: center; color: #151515; padding: 10px 12px 12px; border-radius: 8px;
+  background: repeating-linear-gradient(90deg, rgba(255,255,255,.07) 0 1px, transparent 1px 3px), linear-gradient(#d4d4d4, #9a9a9a);
+  box-shadow: inset 0 1px 0 #fff, 0 6px 16px rgba(0,0,0,.6); text-shadow: 0 1px 0 rgba(255,255,255,.6); }
+.placa-cuenta p { margin: 0 0 6px; font: 400 calc(1.15rem * var(--estirado))/1 var(--titulos); }
+.placa-cuenta__cifras { display: flex; justify-content: center; gap: 12px; }
+.placa-cuenta .cifra { display: flex; flex-direction: column; align-items: center; }
+.placa-cuenta .cifra__n { font: 700 1.6rem/1 var(--maquina); }
+.placa-cuenta .cifra small { font-size: .65rem; color: #333; }

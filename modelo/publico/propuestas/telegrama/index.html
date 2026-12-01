@@ -1,0 +1,59 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="robots" content="noindex, nofollow">
+  <title>El telegrama · Veleta (propuesta)</title>
+  <link rel="preload" href="/fuentes/rl-madena.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="/propuestas/comun.css">
+  <link rel="stylesheet" href="/propuestas/telegrama/telegrama.css">
+  <script src="/propuestas/comun.js"></script>
+  <script src="/propuestas/telegrama/telegrama.js" defer></script>
+</head>
+<body class="p-telegrama">
+  <header class="cabecera"><img src="/img/logo-veleta-blanco.png" alt="Veleta" width="900" height="275"></header>
+  <main class="escenario">
+    <div class="sobre solo-cerrado">
+      <div class="sobre__fondo"></div>
+      <div class="sobre__carta"></div>
+      <div class="sobre__bolsillo"><i class="izq"></i><i class="der"></i><i class="abajo"></i></div>
+      <div class="sobre__solapa"></div>
+      <div class="lacre" aria-hidden="true"><span class="lacre__mitad lacre__izq"><b>V</b></span><span class="lacre__mitad lacre__der"><b>V</b></span></div>
+      <div class="etiqueta">
+        <p>No abrir hasta</p>
+        <div class="etiqueta__cifras"><span class="cifra "><span class="cifra__n" data-c="d">00</span><small>días</small></span><span class="cifra "><span class="cifra__n" data-c="h">00</span><small>horas</small></span><span class="cifra "><span class="cifra__n" data-c="m">00</span><small>min</small></span><span class="cifra "><span class="cifra__n" data-c="s">00</span><small>seg</small></span></div>
+      </div>
+    </div>
+    <article class="telegrama solo-abierto">
+      <header class="telegrama__cabeza"><span class="estirado">Telegrama</span><span class="matasellos">Urgente</span></header>
+      <h1 class="sr">Veleta Navidad, jueves 24 de diciembre, 15:00–20:00, Valencia</h1>
+      <p class="tira" data-teclear>VELETA NAVIDAD STOP</p>
+      <p class="tira" data-teclear>JUEVES 24 DICIEMBRE 15:00-20:00 STOP</p>
+      <p class="tira" data-teclear>VALENCIA STOP</p>
+      <p class="tira" data-teclear>ENTRADAS ABIERTAS STOP ELIGE TRAMO</p>
+      <ul class="telegrama__tramos">
+        <li><a class="tira tira--tramo" data-teclear href="https://veleta.lema.club"><span>PRIMER TRAMO + 2 CERVEZAS</span><b>15 EUR</b></a></li>
+        <li><a class="tira tira--tramo" data-teclear href="https://veleta.lema.club"><span>SEGUNDO TRAMO + 2 CERVEZAS</span><b>18 EUR</b></a></li>
+        <li><a class="tira tira--tramo" data-teclear href="https://veleta.lema.club"><span>TERCER TRAMO + 2 CERVEZAS</span><b>20 EUR</b></a></li>
+      </ul>
+      <a class="boton boton--negro" href="https://veleta.lema.club">Continuar</a>
+    </article>
+    <form class="aviso solo-cerrado" data-falso action="#">
+      <label for="email">Déjanos tu email y te llega el telegrama antes que a nadie</label>
+      <div class="aviso__fila"><input id="email" type="email" required placeholder="tu@email.com" autocomplete="email"><button type="submit">Avísame</button></div>
+      <p class="aviso__ok" hidden>Hecho. Te avisaremos antes que a nadie.</p>
+      <p class="aviso__nota">Modelo: aquí no se envía nada.</p>
+    </form>
+  </main>
+  <footer class="pie">
+    <p>Propuesta 4 de 4 · El telegrama. En el modelo la venta abre a los 20 s para ver cómo se abre.</p>
+    <nav>
+      <a href="/propuestas/caja-fuerte/">Anterior</a>
+      <button type="button" data-repetir>Repetir</button>
+      <button type="button" data-abrir-ya>Abrir ya</button>
+      <a class="siguiente" href="/propuestas/">Ver las 4</a>
+    </nav>
+  </footer>
+</body>
+</html>

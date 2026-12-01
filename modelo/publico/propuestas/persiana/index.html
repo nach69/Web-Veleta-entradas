@@ -1,0 +1,66 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="robots" content="noindex, nofollow">
+  <title>La persiana del bar · Veleta (propuesta)</title>
+  <link rel="preload" href="/fuentes/rl-madena.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="/propuestas/comun.css">
+  <link rel="stylesheet" href="/propuestas/persiana/persiana.css">
+  <script src="/propuestas/comun.js"></script>
+  <script src="/propuestas/persiana/persiana.js" defer></script>
+</head>
+<body class="p-persiana">
+  <header class="cabecera"><img src="/img/logo-veleta-blanco.png" alt="Veleta" width="900" height="275"></header>
+  <main class="escenario">
+    <div class="local">
+      <div class="local__rotulo"><span class="estirado">Bar Veleta</span></div>
+      <div class="local__hueco">
+        <div class="pizarra">
+          <p class="pizarra__hoy">Hoy servimos</p>
+        <div class="evento">
+          <p class="evento__fecha">jueves 24 de diciembre <span class="nw">· 15:00–20:00</span></p>
+          <h1 class="evento__nombre"><span class="estirado">Veleta Navidad</span></h1>
+          <p class="evento__lugar">Valencia</p>
+        </div>
+          <ul class="pizarra__carta">
+            <li><a href="https://veleta.lema.club"><span>Primer tramo<small>+ 2 cervezas</small></span><b class="estirado">15 €</b></a></li>
+            <li><a href="https://veleta.lema.club"><span>Segundo tramo<small>+ 2 cervezas</small></span><b class="estirado">18 €</b></a></li>
+            <li><a href="https://veleta.lema.club"><span>Tercer tramo<small>+ 2 cervezas</small></span><b class="estirado">20 €</b></a></li>
+          </ul>
+        </div>
+        <div class="persiana" aria-hidden="true">
+          <img class="persiana__pintada" src="/img/logo-veleta-negro.png" alt="" width="900" height="275">
+          <div class="placa">
+            <p>Abrimos en</p>
+            <div class="placa__cifras"><span class="cifra "><span class="cifra__n" data-c="d">00</span><small>días</small></span><span class="cifra "><span class="cifra__n" data-c="h">00</span><small>horas</small></span><span class="cifra "><span class="cifra__n" data-c="m">00</span><small>min</small></span><span class="cifra "><span class="cifra__n" data-c="s">00</span><small>seg</small></span></div>
+          </div>
+          <div class="persiana__barra"></div>
+          <svg class="candado" viewBox="0 0 48 64" aria-hidden="true">
+            <path d="M12 30 V18 a12 12 0 0 1 24 0 V30" fill="none" stroke="#bdbdbd" stroke-width="6"/>
+            <rect x="4" y="28" width="40" height="32" rx="5" fill="#9a9a9a" stroke="#d6d6d6" stroke-width="2"/>
+            <circle cx="24" cy="41" r="4" fill="#1a1a1a"/><rect x="22" y="43" width="4" height="9" fill="#1a1a1a"/>
+          </svg>
+        </div>
+      </div>
+    </div>
+    <p class="solo-abierto"><a class="boton" href="https://veleta.lema.club">Continuar</a></p>
+    <form class="aviso solo-cerrado" data-falso action="#">
+      <label for="email">Déjanos tu email y te guardamos sitio en la barra antes de abrir</label>
+      <div class="aviso__fila"><input id="email" type="email" required placeholder="tu@email.com" autocomplete="email"><button type="submit">Avísame</button></div>
+      <p class="aviso__ok" hidden>Hecho. Te avisaremos antes que a nadie.</p>
+      <p class="aviso__nota">Modelo: aquí no se envía nada.</p>
+    </form>
+  </main>
+  <footer class="pie">
+    <p>Propuesta 2 de 4 · La persiana del bar. En el modelo la venta abre a los 20 s para ver cómo se abre.</p>
+    <nav>
+      <a href="/propuestas/taquilla/">Anterior</a>
+      <button type="button" data-repetir>Repetir</button>
+      <button type="button" data-abrir-ya>Abrir ya</button>
+      <a class="siguiente" href="/propuestas/caja-fuerte/">Siguiente</a>
+    </nav>
+  </footer>
+</body>
+</html>

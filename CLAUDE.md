@@ -41,6 +41,15 @@ lista de espera, build, Worker, huellas, legales) sigue valiendo para cualquier 
   maletín), Le Fromage Club, Fred again.., Palace, Kith, ALD, Rosalía, DC10, Razzmatazz, Boiler
   Room, Dekmantel, Keinemusik, Coachella, Amnesia, DICE, Madnesslight, Paripé, Fitz, UNVRS.
   Pendiente: capturas de las que más le gusten.
+- **1/12 (Nacho): «vamos a ejecutar las 4 ideas, una tras otra».** Hechos 4 modelos que se pueden tocar en
+  `modelo/publico/propuestas/` → en la web de prueba en **/propuestas/** (índice) y /propuestas/taquilla/,
+  /persiana/, /caja-fuerte/, /telegrama/, enlazados con «Siguiente». NO tocan la web real ni el hero.
+  Motor común `comun.js` (cuenta atrás; `data-estado` cerrado → abriendo → abierto; ?seg=N, ?abre=AAAA-MM-DDTHH:MM
+  hora de Madrid, ?abierto; botones Repetir y Abrir ya) + `comun.css`. Demo: la venta abre a los 20 s. El email
+  NO envía nada (pone «Modelo: aquí no se envía nada»). Sin JavaScript se ve abierto con los enlaces. Evento de
+  prueba Veleta Navidad, tramos a veleta.lema.club. Probado en Chromium (móvil y ordenador, CSP real, sin JS).
+  Pendiente: que Nacho elija una (o mezcle) y diga la fecha/hora de apertura de venta de cada evento; luego
+  se pasa al motor de la web de verdad (nuevo estado «venta cerrada»).
 
 Referencias nuevas (27/11, por búsqueda web; desde aquí no se pueden abrir las webs, así que
 «Solo leído»):

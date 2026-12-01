@@ -1,0 +1,72 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="robots" content="noindex, nofollow">
+  <title>La taquilla · Veleta (propuesta)</title>
+  <link rel="preload" href="/fuentes/rl-madena.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="/propuestas/comun.css">
+  <link rel="stylesheet" href="/propuestas/taquilla/taquilla.css">
+  <script src="/propuestas/comun.js"></script>
+  <script src="/propuestas/taquilla/taquilla.js" defer></script>
+</head>
+<body class="p-taquilla">
+  <header class="cabecera"><img src="/img/logo-veleta-blanco.png" alt="Veleta" width="900" height="275"></header>
+  <main class="escenario">
+    <div class="taquilla">
+      <div class="taquilla__cartel"><span class="estirado">Taquilla</span></div>
+      <div class="bombillas" aria-hidden="true"><i></i><i></i></div>
+      <div class="taquilla__frente">
+        <div class="tablero">
+          <p class="tablero__rotulo solo-cerrado">La venta abre en</p>
+          <p class="tablero__rotulo solo-abierto">Venta abierta</p>
+          <div class="tablero__cifras"><span class="cifra flap"><span class="cifra__n" data-c="d">00</span><small>días</small></span><span class="cifra flap"><span class="cifra__n" data-c="h">00</span><small>horas</small></span><span class="cifra flap"><span class="cifra__n" data-c="m">00</span><small>min</small></span><span class="cifra flap"><span class="cifra__n" data-c="s">00</span><small>seg</small></span></div>
+        </div>
+        <div class="ventanilla">
+          <div class="ventanilla__dentro">
+        <div class="evento">
+          <p class="evento__fecha">jueves 24 de diciembre <span class="nw">· 15:00–20:00</span></p>
+          <h1 class="evento__nombre"><span class="estirado">Veleta Navidad</span></h1>
+          <p class="evento__lugar">Valencia</p>
+        </div>
+          </div>
+          <div class="ventanilla__persiana" aria-hidden="true"><span>Cerrado</span></div>
+          <div class="ventanilla__reja" aria-hidden="true"></div>
+        </div>
+        <div class="ranura" aria-hidden="true"></div>
+      </div>
+    </div>
+    <div class="entradas solo-abierto">
+      <a class="ticket" href="https://veleta.lema.club">
+        <span class="ticket__cuerpo"><small>Entrada nº 001</small><span class="estirado">Primer tramo</span><em>+ 2 cervezas</em></span>
+        <span class="ticket__precio"><span class="estirado">15 €</span></span>
+      </a>
+      <a class="ticket" href="https://veleta.lema.club">
+        <span class="ticket__cuerpo"><small>Entrada nº 002</small><span class="estirado">Segundo tramo</span><em>+ 2 cervezas</em></span>
+        <span class="ticket__precio"><span class="estirado">18 €</span></span>
+      </a>
+      <a class="ticket" href="https://veleta.lema.club">
+        <span class="ticket__cuerpo"><small>Entrada nº 003</small><span class="estirado">Tercer tramo</span><em>+ 2 cervezas</em></span>
+        <span class="ticket__precio"><span class="estirado">20 €</span></span>
+      </a>
+      <a class="boton" href="https://veleta.lema.club">Continuar</a>
+    </div>
+    <form class="aviso solo-cerrado" data-falso action="#">
+      <label for="email">Déjanos tu email y te abrimos la ventanilla antes</label>
+      <div class="aviso__fila"><input id="email" type="email" required placeholder="tu@email.com" autocomplete="email"><button type="submit">Avísame</button></div>
+      <p class="aviso__ok" hidden>Hecho. Te avisaremos antes que a nadie.</p>
+      <p class="aviso__nota">Modelo: aquí no se envía nada.</p>
+    </form>
+  </main>
+  <footer class="pie">
+    <p>Propuesta 1 de 4 · La taquilla. En el modelo la venta abre a los 20 s para ver cómo se abre.</p>
+    <nav>
+      <a href="/propuestas/">Anterior</a>
+      <button type="button" data-repetir>Repetir</button>
+      <button type="button" data-abrir-ya>Abrir ya</button>
+      <a class="siguiente" href="/propuestas/persiana/">Siguiente</a>
+    </nav>
+  </footer>
+</body>
+</html>

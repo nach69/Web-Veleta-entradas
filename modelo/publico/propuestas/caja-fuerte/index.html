@@ -1,0 +1,86 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="robots" content="noindex, nofollow">
+  <title>La caja fuerte · Veleta (propuesta)</title>
+  <link rel="preload" href="/fuentes/rl-madena.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="/propuestas/comun.css">
+  <link rel="stylesheet" href="/propuestas/caja-fuerte/caja-fuerte.css">
+  <script src="/propuestas/comun.js"></script>
+  <script src="/propuestas/caja-fuerte/caja-fuerte.js" defer></script>
+</head>
+<body class="p-caja-fuerte">
+  <header class="cabecera"><img src="/img/logo-veleta-blanco.png" alt="Veleta" width="900" height="275"></header>
+  <main class="escenario">
+    <div class="caja">
+      <div class="caja__cuerpo">
+        <div class="caja__interior">
+        <div class="evento">
+          <p class="evento__fecha">jueves 24 de diciembre <span class="nw">· 15:00–20:00</span></p>
+          <h1 class="evento__nombre"><span class="estirado">Veleta Navidad</span></h1>
+          <p class="evento__lugar">Valencia</p>
+        </div>
+          <div class="fajos">
+            <a class="fajo" href="https://veleta.lema.club"><span>Primer tramo<small>+ 2 cervezas</small></span><b><span class="estirado">15 €</span></b></a>
+            <a class="fajo" href="https://veleta.lema.club"><span>Segundo tramo<small>+ 2 cervezas</small></span><b><span class="estirado">18 €</span></b></a>
+            <a class="fajo" href="https://veleta.lema.club"><span>Tercer tramo<small>+ 2 cervezas</small></span><b><span class="estirado">20 €</span></b></a>
+          </div>
+        </div>
+        <div class="caja__puerta">
+          <svg class="puerta" viewBox="0 0 300 340" aria-hidden="true">
+            <defs>
+              <linearGradient id="acero" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#404040"/><stop offset=".45" stop-color="#222"/><stop offset="1" stop-color="#111"/></linearGradient>
+              <radialGradient id="brillo" cx=".35" cy=".3" r=".85"><stop offset="0" stop-color="#ededed"/><stop offset=".55" stop-color="#9c9c9c"/><stop offset="1" stop-color="#555"/></radialGradient>
+            </defs>
+            <rect x="1" y="1" width="298" height="338" rx="10" fill="url(#acero)" stroke="#5a5a5a" stroke-width="2"/>
+            <rect x="16" y="16" width="268" height="308" rx="6" fill="none" stroke="#4a4a4a" stroke-width="2"/>
+            <g class="remaches"></g>
+            <rect x="95" y="32" width="110" height="34" rx="4" fill="url(#brillo)"/>
+            <image href="/img/logo-veleta-negro.png" x="104" y="38" width="92" height="22" preserveAspectRatio="xMidYMid meet"/>
+            <circle cx="150" cy="165" r="68" fill="#0c0c0c"/>
+            <g class="dial">
+              <circle cx="150" cy="165" r="64" fill="url(#brillo)"/>
+              <circle cx="150" cy="165" r="57" fill="#171717"/>
+              <g class="marcas"></g>
+              <circle cx="150" cy="165" r="21" fill="url(#brillo)" stroke="#333" stroke-width="1"/>
+              <circle cx="150" cy="165" r="13" fill="none" stroke="#555" stroke-width="1" stroke-dasharray="2 2"/>
+            </g>
+            <path d="M144 88 L156 88 L150 98 Z" fill="#ededed"/>
+            <g class="rueda">
+              <line x1="150" y1="282" x2="150" y2="244" stroke="#a5a5a5" stroke-width="6" stroke-linecap="round"/>
+              <line x1="150" y1="282" x2="183" y2="301" stroke="#a5a5a5" stroke-width="6" stroke-linecap="round"/>
+              <line x1="150" y1="282" x2="117" y2="301" stroke="#a5a5a5" stroke-width="6" stroke-linecap="round"/>
+              <circle cx="150" cy="244" r="6" fill="url(#brillo)"/><circle cx="183" cy="301" r="6" fill="url(#brillo)"/><circle cx="117" cy="301" r="6" fill="url(#brillo)"/>
+              <circle cx="150" cy="282" r="11" fill="url(#brillo)" stroke="#333"/>
+            </g>
+          </svg>
+          <div class="caja__dorso"></div>
+        </div>
+      </div>
+      <div class="caja__pies" aria-hidden="true"><i></i><i></i></div>
+    </div>
+    <div class="placa-cuenta solo-cerrado">
+      <p>Se abre en</p>
+      <div class="placa-cuenta__cifras"><span class="cifra "><span class="cifra__n" data-c="d">00</span><small>días</small></span><span class="cifra "><span class="cifra__n" data-c="h">00</span><small>horas</small></span><span class="cifra "><span class="cifra__n" data-c="m">00</span><small>min</small></span><span class="cifra "><span class="cifra__n" data-c="s">00</span><small>seg</small></span></div>
+    </div>
+    <p class="solo-abierto"><a class="boton" href="https://veleta.lema.club">Continuar</a></p>
+    <form class="aviso solo-cerrado" data-falso action="#">
+      <label for="email">Déjanos tu email y te damos la combinación antes que a nadie</label>
+      <div class="aviso__fila"><input id="email" type="email" required placeholder="tu@email.com" autocomplete="email"><button type="submit">Quiero la combinación</button></div>
+      <p class="aviso__ok" hidden>Hecho. Te avisaremos antes que a nadie.</p>
+      <p class="aviso__nota">Modelo: aquí no se envía nada.</p>
+    </form>
+  </main>
+  <footer class="pie">
+    <p>Propuesta 3 de 4 · La caja fuerte. En el modelo la venta abre a los 20 s para ver cómo se abre.</p>
+    <nav>
+      <a href="/propuestas/persiana/">Anterior</a>
+      <button type="button" data-repetir>Repetir</button>
+      <button type="button" data-abrir-ya>Abrir ya</button>
+      <a class="siguiente" href="/propuestas/telegrama/">Siguiente</a>
+    </nav>
+  </footer>
+</body>
+</html>

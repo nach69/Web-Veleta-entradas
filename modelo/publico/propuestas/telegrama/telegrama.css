@@ -1,0 +1,49 @@
+/* Propuesta 4 · El telegrama: sobre lacrado con «No abrir hasta» y la cuenta atrás.
+   Al abrir la venta se rompe el lacre, se abre la solapa y sale el telegrama, que se escribe a máquina
+   en tiras de papel pegadas (como los telegramas de verdad). */
+.sobre { position: relative; width: 100%; max-width: 380px; aspect-ratio: 16 / 11; margin-top: 56px; perspective: 800px; filter: drop-shadow(0 22px 30px rgba(0,0,0,.7)); }
+.sobre > * { position: absolute; }
+.sobre__fondo { inset: 0; border-radius: 4px; background: linear-gradient(#bcbcbc, #a9a9a9); }
+.sobre__carta { left: 6%; right: 6%; top: 8%; bottom: 6%; background: repeating-linear-gradient(transparent 0 13px, rgba(0,0,0,.06) 13px 14px), #f4f4f4; border-radius: 2px; }
+.sobre__bolsillo { inset: 0; }
+.sobre__bolsillo i { position: absolute; inset: 0; border-radius: 4px; }
+.sobre__bolsillo .izq { background: linear-gradient(100deg, #dcdcdc, #cdcdcd); clip-path: polygon(0 0, 52% 56%, 0 100%); }
+.sobre__bolsillo .der { background: linear-gradient(260deg, #dcdcdc, #cdcdcd); clip-path: polygon(100% 0, 48% 56%, 100% 100%); }
+.sobre__bolsillo .abajo { background: linear-gradient(0deg, #e6e6e6, #d8d8d8); clip-path: polygon(0 100%, 50% 48%, 100% 100%); filter: drop-shadow(0 -1px 0 rgba(0,0,0,.15)); }
+.sobre__solapa { left: 0; right: 0; top: 0; height: 60%; transform-origin: top; z-index: 3; background: linear-gradient(#eaeaea, #d2d2d2); clip-path: polygon(0 0, 100% 0, 50% 100%); }
+.lacre { left: 50%; top: 60%; width: 66px; height: 66px; margin: -33px 0 0 -33px; z-index: 4; }
+.lacre__mitad { position: absolute; inset: 0; border-radius: 50%; display: grid; place-items: center;
+  background: radial-gradient(circle at 35% 30%, #5a5a5a, #1b1b1b 55%, #0b0b0b);
+  box-shadow: 5px 2px 0 -2px #151515, -4px 4px 0 -2px #171717, 2px -5px 0 -2px #161616, -3px -4px 0 -1px #141414, inset 0 0 0 9px rgba(0,0,0,.25), inset 0 0 0 10px rgba(255,255,255,.08); }
+.lacre__mitad b { font: 400 calc(2.2rem * var(--estirado))/1 var(--titulos); color: #2e2e2e; text-shadow: -1px -1px 0 rgba(255,255,255,.22), 1px 1px 1px #000; transform: scaleX(calc(1 / var(--estirado))); }
+.lacre__izq { clip-path: polygon(-20% -20%, 55% -20%, 45% 35%, 58% 60%, 47% 120%, -20% 120%); }
+.lacre__der { clip-path: polygon(55% -20%, 120% -20%, 120% 120%, 47% 120%, 58% 60%, 45% 35%); }
+.etiqueta { left: 50%; bottom: -18%; z-index: 5; transform: translateX(-50%) rotate(-2deg); background: #f7f7f7; color: #111; padding: 10px 16px 10px; text-align: center; box-shadow: 0 6px 14px rgba(0,0,0,.5); white-space: nowrap; }
+.etiqueta p { margin: 0 0 4px; font: 700 .85rem/1 var(--maquina); }
+.etiqueta__cifras { display: flex; gap: 10px; justify-content: center; }
+.etiqueta .cifra { display: flex; flex-direction: column; align-items: center; }
+.etiqueta .cifra__n { font: 700 1.5rem/1 var(--maquina); }
+.etiqueta .cifra small { font-size: .62rem; color: #555; }
+.p-telegrama .aviso { margin-top: 44px; }
+.js[data-estado="abriendo"] .p-telegrama .aviso { visibility: hidden; }
+
+/* Telegrama abierto */
+.telegrama { width: 100%; max-width: 380px; color: #111; padding: 18px 16px 20px; border-radius: 3px; display: flex; flex-direction: column; align-items: flex-start; gap: 7px;
+  background: radial-gradient(circle at 80% 10%, rgba(255,255,255,.4), transparent 50%), linear-gradient(#d9d9d9, #c9c9c9); box-shadow: 0 24px 40px rgba(0,0,0,.7);
+  transform-origin: top; animation: desplegar .7s cubic-bezier(.2, .8, .3, 1) both; }
+@keyframes desplegar { from { transform: perspective(700px) rotateX(-70deg); opacity: 0; } }
+.telegrama__cabeza { width: 100%; display: flex; align-items: center; justify-content: space-between; margin-bottom: 8px; font-size: calc(2rem * var(--estirado)); }
+.telegrama__cabeza .estirado { transform-origin: left; }
+.matasellos { font: 700 .85rem/1 var(--maquina); text-transform: uppercase; border: 2px solid #111; border-radius: 6px; padding: 6px 8px; transform: rotate(-9deg); opacity: .8; }
+.tira { margin: 0; font: 700 .88rem/1.35 var(--maquina); background: #f8f8f8; padding: 4px 8px; box-shadow: 0 1px 2px rgba(0,0,0,.25); }
+.tira:nth-of-type(odd) { transform: rotate(-.4deg); }
+.tira:nth-of-type(even) { transform: rotate(.3deg); }
+.telegrama__tramos { list-style: none; margin: 6px 0 4px; padding: 0; width: 100%; display: grid; gap: 8px; }
+.tira--tramo { display: flex; justify-content: space-between; gap: 10px; text-decoration: none; padding: 10px 10px; font-size: .86rem; }
+.tira--tramo b { white-space: nowrap; }
+.tira--tramo:active { background: #111; color: #f3f3f3; }
+.telegrama .boton { align-self: center; margin-top: 8px; }
+.js .telegrama [data-teclear] { clip-path: inset(0 100% 0 0); }
+.js .telegrama [data-teclear].hecho { clip-path: none; }
+.js .telegrama .boton { opacity: 0; transition: opacity .4s; }
+.js .telegrama.escrito .boton { opacity: 1; }
