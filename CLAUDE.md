@@ -26,7 +26,7 @@ lista de espera, build, Worker, huellas, legales) sigue valiendo para cualquier 
 
 - **1/12 (Nacho): le gusta la idea del maletín de Pompeii con CUENTA ATRÁS HASTA QUE ABRE LA
   VENTA, pero con OTRO OBJETO** (no maletín), siempre con nuestra estética (B/N, vintage). Dijo que
-  mandaba webs de referencia, pero no llegaron (ni en el chat ni en el Drive): pedírselas.
+  mandaba webs de referencia (llegaron después en el chat: ver abajo).
   Implica un estado nuevo «venta cerrada» (contador + email de aviso/acceso anticipado) antes de
   «con evento» (tramos), con un dato nuevo por evento: fecha y hora de apertura de la venta.
   Objetos propuestos (chat 1/12): taquilla de cine antigua, persiana metálica de bar, caja fuerte
