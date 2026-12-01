@@ -31,6 +31,16 @@ lista de espera, build, Worker, huellas, legales) sigue valiendo para cualquier 
   «con evento» (tramos), con un dato nuevo por evento: fecha y hora de apertura de la venta.
   Objetos propuestos (chat 1/12): taquilla de cine antigua, persiana metálica de bar, caja fuerte
   antigua, telegrama/sobre lacrado. Pendiente que elija.
+- **1/12: Nacho pasó 28 webs de referencia** (desde aquí no se abren: todo «Solo leído», por
+  búsqueda). Lo útil para el contador: preinscripción/acceso anticipado por email antes de la
+  venta (Glastonbury, Tomorrowland, Corteiz); anunciar solo «día y hora» del drop (Nude Project
+  «drop martes 21:00», Supreme jueves 11:00); reloj que cuenta hasta el sorteo (Nike SNKRS);
+  la espera como espectáculo en directo (Frank Ocean, emisión de él construyendo una escalera
+  antes del disco); personalidad de máquina retro que se maneja (Lumon / Severance); misterio y
+  casi nada de interfaz (Berghain, Charli XCX «brat»). Sin datos útiles: Pompeii (no aparece el
+  maletín), Le Fromage Club, Fred again.., Palace, Kith, ALD, Rosalía, DC10, Razzmatazz, Boiler
+  Room, Dekmantel, Keinemusik, Coachella, Amnesia, DICE, Madnesslight, Paripé, Fitz, UNVRS.
+  Pendiente: capturas de las que más le gusten.
 
 Referencias nuevas (27/11, por búsqueda web; desde aquí no se pueden abrir las webs, así que
 «Solo leído»):
