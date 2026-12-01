@@ -24,6 +24,14 @@ alternativas en el chat (método BICI, solo parte de Idea) y está pendiente que
 el código del hero hasta que Nacho decida. Lo técnico (dos estados por fecha, tramos a Lema,
 lista de espera, build, Worker, huellas, legales) sigue valiendo para cualquier opción.
 
+- **1/12 (Nacho): le gusta la idea del maletín de Pompeii con CUENTA ATRÁS HASTA QUE ABRE LA
+  VENTA, pero con OTRO OBJETO** (no maletín), siempre con nuestra estética (B/N, vintage). Dijo que
+  mandaba webs de referencia, pero no llegaron (ni en el chat ni en el Drive): pedírselas.
+  Implica un estado nuevo «venta cerrada» (contador + email de aviso/acceso anticipado) antes de
+  «con evento» (tramos), con un dato nuevo por evento: fecha y hora de apertura de la venta.
+  Objetos propuestos (chat 1/12): taquilla de cine antigua, persiana metálica de bar, caja fuerte
+  antigua, telegrama/sobre lacrado. Pendiente que elija.
+
 Referencias nuevas (27/11, por búsqueda web; desde aquí no se pueden abrir las webs, así que
 «Solo leído»):
 - **Pompeii** (Madrid): Nacho recuerda una web suya en la que «abren un maletín y hay un
